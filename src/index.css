@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+src/Components/Navbar.jsx
+
+
+body {
+  @apply bg-white text-gray-900;
+}
